@@ -1,0 +1,5 @@
+# Ignore the cloned lecture repository
+Thunder/
+# Ignore python cache files
+__pycache__/
+*.pyc
